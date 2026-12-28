@@ -1,0 +1,13 @@
+- insert:
+    - id: dsh-windows-cua
+      name: dsh-windows-cua
+      config:
+        yieldQuietMs: 2500
+        doubleEscWindowMs: 800
+        textEventIntervalMs: 2
+        connectTimeoutMs: 45000
+        opTimeoutMs: 15000
+        screenshotTimeoutMs: 30000
+        maxResponseBytes: 67108864
+        saveScreenshots: true
+        helperPath: ""
